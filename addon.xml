@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon
+    id="plugin.video.xboxtube"
+    name="Xbox Tube"
+    version="0.1.0"
+    provider-name="Xbox Tube">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+
+  <extension point="xbmc.addon.metadata">
+    <summary>YouTube-style video hub for Xbox Kodi</summary>
+    <description>A controller-friendly video interface prototype.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+  </extension>
+</addon>
